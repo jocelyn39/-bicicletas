@@ -1,0 +1,10 @@
+cl\duoc\envios\config\DataLoader.class
+cl\duoc\envios\dto\EnvioDTO.class
+cl\duoc\envios\EnviosApplication.class
+cl\duoc\envios\model\EstadoEnvio.class
+cl\duoc\envios\client\UsuarioClient.class
+cl\duoc\envios\repository\EnvioRepository.class
+cl\duoc\envios\client\OrdenClient.class
+cl\duoc\envios\service\EnvioService.class
+cl\duoc\envios\controller\EnvioController.class
+cl\duoc\envios\model\Envio.class

@@ -1,0 +1,8 @@
+cl\duoc\notificaciones\NotificacionesApplication.class
+cl\duoc\notificaciones\model\Notificacion.class
+cl\duoc\notificaciones\repository\NotificacionRepository.class
+cl\duoc\notificaciones\config\DataLoader.class
+cl\duoc\notificaciones\controller\NotificacionController.class
+cl\duoc\notificaciones\model\TipoNotificacion.class
+cl\duoc\notificaciones\service\NotificacionService.class
+cl\duoc\notificaciones\dto\NotificacionDTO.class
